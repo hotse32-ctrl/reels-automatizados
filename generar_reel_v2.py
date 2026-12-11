@@ -1031,7 +1031,7 @@ def main():
             if not args.no_publicar:
                 titulo = tema["nombre"]
                 descripcion = guion
-                publicar_youtube(ruta_salida, titulo, descripcion)
+                # publicar_youtube(ruta_salida, titulo, descripcion)
                 publicar_instagram_todo(ruta_salida, titulo, descripcion)
                 publicar_threads(ruta_salida, titulo, descripcion)
                 nombre_drive = f"tema{tema['id']}_{re.sub(r'[^a-zA-Z0-9]+', '_', tema['nombre'])}.mp4"
